@@ -75,7 +75,7 @@ If Git is not installed, you can also download the repository as a ZIP file from
 
 Open Terminal or Command Prompt and run:
 
-    git clone <repository-url>
+    git clone https://github.com/vidhipatel2327/java-banking-simulator.git
 
 This downloads the project to your computer.
 
